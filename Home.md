@@ -1,5 +1,5 @@
-# Main page
+# **Main page**
 links on general way:
-## * list1
-## * list2
-## * list3
+* [[list1]]
+* [[list2]]
+* [[list3]]
